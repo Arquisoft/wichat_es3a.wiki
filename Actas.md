@@ -13,6 +13,6 @@
 * Investigar Wikidata: Yeray y Diego
 * Revisar requisitos: Todos
 
-### Datos extra
+## Datos extra
 * LLM: gemini y empathy
 
