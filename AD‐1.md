@@ -1,5 +1,4 @@
-# [AD_1]
-## Title
+# TypeScript
 Use of TypeScript in project coding.
 ## Status
 Approved
