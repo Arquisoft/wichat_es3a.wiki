@@ -2,6 +2,7 @@
 ## [03/02/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-03-02-2025)
 ## [10/02/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-10-02-2025)
 ## [17/02/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-17-02-2025)
+## [24/02/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-24-02-2025)
 # Decisiones arquitectóicas
 ## [TypeScript](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐1)
 ## [Trunk-Based Development](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐2)
