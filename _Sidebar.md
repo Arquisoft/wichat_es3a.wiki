@@ -6,9 +6,9 @@
 * [24/02/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-24-02-2025)
 ## Sprint 1
 # Decisiones arquitectóicas
-## Tecnologías
+## Tecnologías de desarrollo
 * [TypeScript](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐1)
-## Control de versiones
+## Infraestructura
 * [Trunk-Based Development](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐2)
 # Prototipos de pantalla
 * [Prototipo Inicio](https://github.com/Arquisoft/wichat_es3a/wiki/VT-1)
