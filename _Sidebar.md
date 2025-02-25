@@ -4,6 +4,7 @@
 * [10/02/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-10-02-2025)
 * [17/02/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-17-02-2025)
 ## Sprint 1 (Prototipo)
+* [24/02/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-24-02-2025)
 ## Sprint 2 (Version 1.0)
 ## Sprint 3 (Version 1.1)
 # Decisiones arquitectóicas
