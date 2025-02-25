@@ -6,3 +6,5 @@
 # Decisiones arquitectóicas
 ## [TypeScript](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐1)
 ## [Trunk-Based Development](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐2)
+# Prototipos de pantalla
+## [Prototipo Inicio](https://github.com/Arquisoft/wichat_es3a/wiki/VT-1)
