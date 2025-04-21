@@ -1,7 +1,7 @@
 # TypeScript
 Use of TypeScript in project coding.
 ## Status
-Modified
+Modified (!)
 ## Context
 A language was needed for web development, and a statically typed one was preferred over a dynamically typed one.
 ### Alternatives
