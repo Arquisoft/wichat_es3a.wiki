@@ -14,6 +14,8 @@
 ## Sprint 3 (Version 1.1)
 * [07/04/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-07-04-2025)
 * [21/04/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-21-04-2025)
+* [28/04/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-28-04-2025)
+
 # DECISIONES ARQUITECTÓNICAS
 ## Tecnologías de desarrollo
 * [TypeScript](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐1)
