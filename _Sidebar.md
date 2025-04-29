@@ -27,4 +27,9 @@
 * [Trunk-Based Development](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐2)
 ## Integración
 # PROTOTIPOS DE PANTALLA
-* [Prototipo Inicio](https://github.com/Arquisoft/wichat_es3a/wiki/VT-1)
+* [Prototipo Inicio juego](https://github.com/Arquisoft/wichat_es3a/wiki/VT-1)
+* [Prototipo Juego](https://github.com/Arquisoft/wichat_es3a/wiki/VT-2)
+* [Prototipo Pregunta](https://github.com/Arquisoft/wichat_es3a/wiki/VT-3)
+* [Prototipo Principal](https://github.com/Arquisoft/wichat_es3a/wiki/VT-4)
+* [Prototipo Historial](https://github.com/Arquisoft/wichat_es3a/wiki/VT-5)
+* [Prototipo Juego de Cartas](https://github.com/Arquisoft/wichat_es3a/wiki/VT-6)
