@@ -18,8 +18,8 @@
 
 # DECISIONES ARQUITECTÓNICAS
 ## Estilo de Arquitectura
-* [Microservicios]
-* [REST]
+* [Microservicios]()
+* [REST]()
 ## Tecnologías de desarrollo
 * [TypeScript](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐1)
 * [Node.js](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐3)
@@ -27,11 +27,11 @@
 * [MongoDB](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐5)
 ## Estrategias
 * [Trunk-Based Development](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐2)
-* [CI/CD]
+* [CI/CD]()
 ## Infraestructura
-* [Docker]
+* [Docker]()
 ## Documentación
-* [API]
+* [API]()
 # PROTOTIPOS DE PANTALLA
 * [Prototipo Inicio juego](https://github.com/Arquisoft/wichat_es3a/wiki/VT-1)
 * [Prototipo Juego](https://github.com/Arquisoft/wichat_es3a/wiki/VT-2)
