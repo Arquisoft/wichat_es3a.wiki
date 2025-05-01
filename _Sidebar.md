@@ -17,15 +17,21 @@
 * [28/04/2025](https://github.com/Arquisoft/wichat_es3a/wiki/MM-28-04-2025)
 
 # DECISIONES ARQUITECTÓNICAS
+## Estilo de Arquitectura
+* [Microservicios]
+* [REST]
 ## Tecnologías de desarrollo
 * [TypeScript](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐1)
 * [Node.js](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐3)
 * [TypeScript & React](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐4)
-## Bases de datos
 * [MongoDB](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐5)
-## Infraestructura
+## Estrategias
 * [Trunk-Based Development](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐2)
-## Integración
+* [CI/CD]
+## Infraestructura
+* [Docker]
+## Documentación
+* [API]
 # PROTOTIPOS DE PANTALLA
 * [Prototipo Inicio juego](https://github.com/Arquisoft/wichat_es3a/wiki/VT-1)
 * [Prototipo Juego](https://github.com/Arquisoft/wichat_es3a/wiki/VT-2)
