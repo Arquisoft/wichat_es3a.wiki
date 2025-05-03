@@ -14,4 +14,4 @@ We adopted **Docker** as the core tool for containerizing all services and infra
 * Guarantees consistent environments across all stages of development.  
 * Simplifies onboarding by reducing environment setup to a single command.  
 * Enhances reproducibility, isolation, and portability of services.  
-* Serves as a foundation for future deployment with container orchestration tools (e.g., Kubernetes).  
+* Serves as a foundation for future deployment with container orchestration tools (Azure).  
