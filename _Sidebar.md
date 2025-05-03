@@ -18,7 +18,7 @@
 
 # DECISIONES ARQUITECTÓNICAS
 ## Estilo de Arquitectura
-* [Microservicios]()
+* [Microservicios](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐6)
 * [REST]()
 ## Tecnologías de desarrollo
 * [TypeScript](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐1)
