@@ -27,11 +27,11 @@
 * [MongoDB](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐5)
 ## Estrategias
 * [Trunk-Based Development](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐2)
-* [CI/CD]()
+* [CI/CD](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐9)
 ## Infraestructura
-* [Docker]()
+* [Docker](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐8)
 ## Documentación
-* [API]()
+* [API](https://github.com/Arquisoft/wichat_es3a/wiki/AD‐10)
 # PROTOTIPOS DE PANTALLA
 * [Prototipo Inicio juego](https://github.com/Arquisoft/wichat_es3a/wiki/VT-1)
 * [Prototipo Juego](https://github.com/Arquisoft/wichat_es3a/wiki/VT-2)
